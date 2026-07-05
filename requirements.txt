@@ -1,0 +1,13 @@
+numpy>=1.20.0
+opencv-python>=4.5.0
+scipy>=1.6.0
+matplotlib>=3.3.0
+streamlit>=1.10.0
+fastapi>=0.80.0
+uvicorn>=0.17.0
+python-multipart>=0.0.5
+pydantic>=1.9.0
+pytest>=7.0.0
+# PyTorch is optional but recommended; fallback is implemented if import fails
+# torch
+# torchvision
